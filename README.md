@@ -75,3 +75,9 @@ O programa imprime a verificação de qualidade e as cinco respostas no terminal
 
 **William Oshiro** — Customer Success/CX com dados aplicados a vendas e clientes; estudando Banco de Dados no Mackenzie EAD.
 [LinkedIn](https://www.linkedin.com/in/williamoshiro/) · [GitHub](https://github.com/willoshiro)
+
+## Outros projetos
+
+- 📊 **[Dashboard de Vendas de Eletrodomésticos — Power BI](https://github.com/willoshiro/power-bi-vendas-eletrodomesticos)** — dashboard de vendas por estado, item e ano, com 2.121 unidades analisadas.
+- 🗄️ **[SQL — Banco de Dados para Data Science](https://github.com/willoshiro/sql-banco-de-dados-data-science)** — modelagem da Fábrica Aurora em SQL Server 2025 Express.
+- 👤 **[Meu perfil no GitHub](https://github.com/willoshiro)** — CS/CX com dados aplicados a vendas e clientes.
